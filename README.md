@@ -992,5 +992,6 @@ Examples of generated outputs include CSV summaries and PDF plots. `data/cvepath
 1. Identifier-masking contamination check
 2. Post-cutoff held-out reconstruction check (14 Python CVEs after the GPT-5.2 cutoff)
 3. Claude fail-case analysis of the 10 NOR = 0 cases in original Figure 4
+4. Hunk-extraction example for CVE-2022-23612
 
 ---
